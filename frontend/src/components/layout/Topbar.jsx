@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
 import { useLiveData } from '../../context/LiveDataContext.jsx';
-import DemoModeButton from '../dashboard/DemoModeButton.jsx';
 
 export default function Topbar() {
   const { connected, liveAlerts } = useLiveData();
@@ -37,8 +36,6 @@ export default function Topbar() {
             />
             {connected ? 'Live feed' : 'Reconnecting'}
           </motion.div>
-
-          <DemoModeButton compact />
 
           <Link
             to="/alerts"

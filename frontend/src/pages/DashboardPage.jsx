@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowUpRight, Radar } from 'lucide-react';
 
-import DemoModeButton from '../components/dashboard/DemoModeButton.jsx';
 import ThreatOverview from '../components/dashboard/command/ThreatOverview.jsx';
 import RiskScoreGauge from '../components/dashboard/command/RiskScoreGauge.jsx';
 import CommandLiveFeed from '../components/dashboard/command/CommandLiveFeed.jsx';
@@ -64,7 +63,6 @@ export default function DashboardPage() {
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <DemoModeButton />
           <Link
             to="/analytics"
             className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.04] px-3 py-2 text-xs font-semibold text-slate-300 transition hover:border-blue-500/30 hover:text-white"

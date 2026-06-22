@@ -59,7 +59,7 @@ export default function GeographyPage() {
         <Mini label="Total blocked" value={formatCompactCurrency(totals.blocked)} tone="warning" />
       </div>
 
-      <Card animate={false} className="overflow-hidden">
+      <Card animate={false} className="overflow-visible">
         <div className="mb-3 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
           <span>Hover for country drill-down. Drag to pan, scroll to zoom.</span>
           <span className="inline-flex items-center gap-2">
